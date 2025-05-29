@@ -1,0 +1,141 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.legend-box {
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  border: 1px solid #dee2e6;
+}
+
+.legend-box span {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 3px;
+  border: 1px solid #666;
+}
+
+.work-color {
+  background-color: #ccc;
+}
+
+.rest-color {
+  background-color: #8fbc8f;
+}
+
+.holiday-color {
+  background-color: transparent;
+  border: 1px solid red !important;
+}
+
+.calendar-wrapper {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.weeks-column {
+  display: flex;
+  flex-direction: column;
+  margin-right: 5px;
+}
+
+.week-number {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  width: 40px;
+  font-size: 0.9rem;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  flex-grow: 1;
+}
+
+.day-name {
+  text-align: center;
+  padding: 5px;
+  font-weight: bold;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  font-size: 0.9rem;
+}
+
+.day {
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 3px;
+  border: 1px solid #dee2e6;
+  font-size: 0.9rem;
+  position: relative;
+}
+
+.day.work {
+  background-color: #ccc;
+}
+
+.day.rest {
+  background-color: #8fbc8f;
+}
+
+.holiday-mark {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 6px;
+  height: 6px;
+  background-color: red;
+  border-radius: 50%;
+}
+
+.month-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.holiday-list {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  border: 1px solid #dee2e6;
+  font-size: 0.9rem;
+}
+
+.holiday-item {
+  color: #dc3545;
+  margin: 5px 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .week-number {
+    height: 60px;
+    width: 30px;
+    font-size: 0.7rem;
+  }
+  
+  .day {
+    height: 60px;
+    font-size: 0.8rem;
+  }
+  
+  .day-name {
+    font-size: 0.7rem;
+    padding: 3px;
+  }
+  
+  .legend-box {
+    font-size: 0.8rem;
+  }
+}
