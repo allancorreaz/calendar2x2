@@ -1,5 +1,7 @@
 # Calendário Escala 2x2
 
+**Status: projeto pessoal/estudo, sem publicação oficial.**
+
 Este projeto exibe um calendário visual baseado na escala de trabalho **2x2** (2 dias de trabalho, 2 dias de folga), iniciando a contagem em **10 de junho de 2025**.
 
 ## Funcionalidades
